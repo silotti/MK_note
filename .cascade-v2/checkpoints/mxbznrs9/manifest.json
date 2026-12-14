@@ -1,0 +1,1 @@
+{"id":"mxbznrs9","label":"crie um instalador para que eu possa usar esse programa como","time":1796570450793,"files":[{"rel":"installer\\MK_note.cs","existed":true},{"rel":"installer\\Instalador.cs","existed":true},{"rel":"installer\\gerar-icone.ps1","existed":true},{"rel":"build-instalador.bat","existed":true},{"rel":"README.md","existed":true}],"at":"after"}

@@ -1,0 +1,22 @@
+=================================================
+ MK_note - Bloco de notas para .md
+ versao 1.0.0 - instalacao por usuario (sem administrador)
+=================================================
+
+Abrindo o seletor oficial do Windows para arquivos .md.
+
+Na janela que vai aparecer:
+  1) escolha "MK_note" (se nao estiver na lista, use
+     "Mais aplicativos" e aponte para:
+     C:\Users\leona\AppData\Local\Programs\MK_note\MK_note.exe)
+  2) marque "Sempre usar este aplicativo para abrir arquivos .md"
+  3) clique em OK
+
+Quem grava a escolha e o proprio Windows - o instalador nao escreve nada.
+
+(SHOpenWithDialog: 0x00000000 apos 5862 ms)
+
+UserChoice de .md agora: Tinta.MarkdownFile
+O .md ainda nao aponta para o MK_note.
+Se voce marcou "Sempre usar", tente abrir um .md; o Windows pode levar
+alguns segundos para atualizar o cache. Senao, repita e marque a caixa.
